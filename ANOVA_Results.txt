@@ -1,0 +1,10 @@
+Analysis of Variance:
+
+                     Sum of squares       df      Mean square
+
+  Regression           1.54471e+012        5     3.08942e+011
+  Residual             2.33734e+011      994     2.35145e+008
+  Total                1.77845e+012      999     1.78023e+009
+
+  R^2 = 1.54471e+012 / 1.77845e+012 = 0.868574
+  F(5, 994) = 3.08942e+011 / 2.35145e+008 = 1313.84 [p-value 0]

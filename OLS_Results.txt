@@ -1,0 +1,36 @@
+﻿Model 1: OLS, using observations 1-1000
+Dependent variable: Price
+
+             coefficient   std. error   t-ratio    p-value 
+  ---------------------------------------------------------
+  const       6911.88      4289.37       1.611    0.1074   
+  Sqft          83.1832       1.67173   49.76     4.34e-272 ***
+  Age         −192.991       51.5666    −3.743    0.0002    ***
+  Utown      60196.2        971.531     61.96     0.0000    ***
+  Pool        4352.57      1205.26       3.611    0.0003    ***
+  Fplace      1398.81       976.807      1.432    0.1525   
+
+Mean dependent var   247655.7   S.D. dependent var   42192.73
+Sum squared resid    2.34e+11   S.E. of regression   15334.44
+R-squared            0.868574   Adjusted R-squared   0.867913
+F(5, 994)            1313.837   P-value(F)           0.000000
+Log-likelihood      −11053.79   Akaike criterion     22119.57
+Schwarz criterion    22149.02   Hannan-Quinn         22130.76
+
+Excluding the constant, p-value was highest for variable 6 (Fplace)
+
+White's test for heteroskedasticity -
+  Null hypothesis: heteroskedasticity not present
+  Test statistic: LM = 24.4371
+  with p-value = P(Chi-square(17) > 24.4371) = 0.108036
+
+RESET test for specification -
+  Null hypothesis: specification is adequate
+  Test statistic: F(2, 992) = 7.50472
+  with p-value = P(F(2, 992) > 7.50472) = 0.000582305
+
+Test for normality of residual -
+  Null hypothesis: error is normally distributed
+  Test statistic: Chi-square(2) = 0.28569
+  with p-value = 0.866888
+
